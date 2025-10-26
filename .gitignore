@@ -1,0 +1,11 @@
+# Ignore virtual environments
+venv/
+venv_wsl/
+__pycache__/
+
+# Ignore compressed data files (optional, but good practice if they are large)
+*.zip
+# Ignore output and logs
+output/
+logs/
+*.log

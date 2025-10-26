@@ -1,12 +1,14 @@
-# Minimal package to use MIMII dataset baseline.
-keras==2.1.6
-Keras-Applications==1.0.8
-Keras-Preprocessing==1.0.5
-matplotlib==3.0.3
-numpy==1.16.0
-PyYAML==5.1
-scikit-learn==0.20.2
-librosa==0.6.0
-audioread==2.1.5
-setuptools==41.0.0
-tensorflow==1.15.0
+# --- Core ML Libraries (Compatible with Python 3.12) ---
+#Let pip find the best compatible version for your WSL Python 3.12 environment.
+tensorflow
+
+# Librosa and Scikit-learn should be compatible with Python 3.12 at their latest versions.
+librosa
+scikit-learn
+
+# --- Dependencies ---
+# Pip should automatically resolve the best versions for these based on TF 2.20.0
+numpy==1.24.3
+pandas
+matplotlib
+h5py

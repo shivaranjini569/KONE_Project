@@ -1,0 +1,9 @@
+{
+    "SR": 16000,
+    "N_FFT": 1024,
+    "HOP_LENGTH": 512,
+    "N_MELS": 128,
+    "FRAME_SIZE": 94,
+    "GLOBAL_MIN": -78.26982116699219,
+    "GLOBAL_MAX": 9.5367431640625e-07
+}
